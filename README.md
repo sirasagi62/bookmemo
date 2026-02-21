@@ -18,7 +18,7 @@ After creating the file, the tool automatically changes the working directory to
 
 ## Prerequisites
 
-* Go 1.16 or higher
+* Go 1.25 or higher
 * Neovim (`nvim`)
 
 ## Installation and Build
@@ -62,7 +62,7 @@ published: 2015
 date_read: 2026-02-21
 ---
 
-# Conditions for Innovation Diffusion
+# Practical Vim
 
 ```
 
